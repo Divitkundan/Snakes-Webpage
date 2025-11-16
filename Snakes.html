@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snakes - Divit</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 25px;
+      font-family: "Segoe UI", sans-serif;
+      background: #0d0d0d;
+      color: #f2f2f2;
+      overflow-x: hidden;
+    }
+
+    header, section, footer {
+      background: #1b1b1b;
+      padding: 28px;
+      border-radius: 18px;
+      max-width: 900px;
+      margin: 25px auto;
+      box-shadow: 0 4px 28px rgba(0,0,0,0.8);
+      animation: fadeIn 1s ease;
+    }
+
+    h1, h2 { text-align: center; color: #e8e8e8; }
+    p { line-height: 1.7; }
+    figcaption { text-align: center; margin-top: 8px; color: #cccccc; }
+
+    /* animations */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(22px); }
+      to { opacity: 1; transform: translateY(0px); }
+    }
+
+    .snake-svg { animation: float 4s infinite ease-in-out; }
+
+    .info-card {
+      background: #242424;
+      padding: 18px;
+      border-radius: 14px;
+      margin-top: 18px;
+      box-shadow: 0 3px 18px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐍 Snakes — Elegant, Ancient & Mysterious</h1>
+</header>
+
+<section>
+  <h2>About Snakes</h2>
+  <p>Snakes are some of the world’s most fascinating and ancient creatures, having existed for over 100 million years. They belong to the order <em>Squamata</em> and can be found on every continent except Antarctica. Despite their reputation, most snakes are not dangerous to humans and play crucial ecological roles in controlling rodent and insect populations.</p>
+
+  <p>Snakes vary tremendously in size, color, and behavior. Some species, like the green tree python, spend their lives in trees, while others, such as the sidewinder, have developed unique movements to glide across desert sands. They rely on a combination of evolutionary adaptations — heat-sensing pits, flexible jaws, camouflage, and vibration detection — to hunt and survive.</p>
+
+  <p>Contrary to popular belief, snakes are not aggressive by default. They avoid conflict when possible and strike only when threatened. Their silent movements and graceful motions make them one of nature’s most misunderstood yet extraordinary animals.</p>
+</section>
+
+<section>
+  <h2>Snake SVG Illustrations</h2>
+  <p style="text-align:center;color:#cccccc;">Simple, stylized and cute SVG snakes</p>
+
+  <div class="info-card">
+    <figure>
+      <svg class="snake-svg" width="240" height="160" viewBox="0 0 240 160">
+        <path d="M20 80 q60 -60 120 0 t60 0" stroke="#6dd16d" stroke-width="12" fill="none" stroke-linecap="round" />
+        <circle cx="200" cy="80" r="10" fill="#6dd16d" />
+        <circle cx="204" cy="76" r="3" fill="#ffffff" />
+      </svg>
+      <figcaption>Curved Green Snake</figcaption>
+    </figure>
+  </div>
+
+  <div class="info-card">
+    <figure>
+      <svg class="snake-svg" width="260" height="170" viewBox="0 0 260 170">
+        <path d="M30 110 q40 -80 100 -40 t80 -10" stroke="#c9a858" stroke-width="14" fill="none" stroke-linecap="round" />
+        <circle cx="210" cy="60" r="12" fill="#c9a858" />
+        <circle cx="214" cy="56" r="4" fill="#ffffff" />
+      </svg>
+      <figcaption>Golden Desert Snake</figcaption>
+    </figure>
+  </div>
+
+  <div class="info-card">
+    <figure>
+      <svg class="snake-svg" width="240" height="160" viewBox="0 0 240 160">
+        <path d="M40 120 q50 -40 100 -20 t40 -40" stroke="#9e6cd1" stroke-width="13" fill="none" stroke-linecap="round" />
+        <circle cx="180" cy="60" r="11" fill="#9e6cd1" />
+        <circle cx="184" cy="56" r="3" fill="#ffffff" />
+      </svg>
+      <figcaption>Purple Forest Snake</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <h2>More Information</h2>
+
+  <div class="info-card">
+    <p><strong>Flexible Jaws:</strong> Snakes can open their mouths up to 150 degrees, allowing them to swallow prey far larger than their head. Their skull bones are loosely connected, giving them exceptional flexibility.</p>
+  </div>
+
+  <div class="info-card">
+    <p><strong>Heat Vision:</strong> Species like pythons, boas and vipers have heat-sensing pits that detect infrared radiation. This allows them to "see" warm-blooded prey even in complete darkness.</p>
+  </div>
+
+  <div class="info-card">
+    <p><strong>Shedding:</strong> Snakes shed their skin several times a year in a process called <em>ecdysis</em>. This helps them grow, remove parasites, and replace damaged outer layers.</p>
+  </div>
+
+  <div class="info-card">
+    <p><strong>Venom vs. Constriction:</strong> While venomous snakes use toxins to immobilize prey, non-venomous species like boas and pythons rely on constriction. Only about 15% of snake species are venomous.</p>
+  </div>
+</section>
+
+<footer>
+  <p style="text-align:center;color:#bbbbbb;"><small>Made by Divit Kundan</small></p>
+</footer>
+
+</body>
+</html>
